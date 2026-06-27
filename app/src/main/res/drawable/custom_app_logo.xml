@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Premium squircle background card in Apple Teal -->
+    <path
+        android:fillColor="#FF00C7BE"
+        android:pathData="M 35,10 L 85,10 C 105,10 110,15 110,35 L 110,85 C 110,105 105,110 85,110 L 35,110 C 15,110 10,105 10,85 L 10,35 C 10,15 15,10 35,10 Z" />
+
+    <!-- Sleek and bold white checkmark -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 38,58 L 54,74 L 82,40" />
+
+</vector>

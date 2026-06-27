@@ -1,0 +1,6 @@
+{
+  "name": "To Do",
+  "description": "Aplikasi To-Do List dan Daily Planner pribadi dengan desain premium ala Apple.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
